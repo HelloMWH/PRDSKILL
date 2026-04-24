@@ -1,0 +1,1 @@
+{"name":"sunsizhe-ssz--prd-intelligence","version":"0.1.0","description":"PRD全能智库 - 从\"一句话需求\"到\"开发能听懂的PRD\"，并自动生成客服FAQ和市场宣推材料。基于9-Agent Multi-Agent架构，包含需求分析、PRD撰写、双视角评审、数据验证、竞品调研、客服FAQ生成、市场宣推材料生成和周报汇总。人类全程只需参与3分钟用于关键决策确认。","publishConfig":{"registry":"https://contextlab.alibaba-inc.com/skill"}}
